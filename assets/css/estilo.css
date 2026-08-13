@@ -1,0 +1,157 @@
+@import url('reset.css');
+
+body{
+    font-size: 18px; 
+}
+.topo{
+    width: 1440px;
+    height: 56px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 24px;
+}
+
+#logo{
+    width: 146px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+.logo-tube{
+    width: 90px;
+    height: 20px;
+}
+
+.buscar{
+    width: 404px;
+    height: 40px;
+    float: left;
+    border: 1px solid #CCC;
+}
+
+#social{
+    width: 130px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+
+#social img{
+    width: 47px;
+    height: 47px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.image{
+    width: 952px;
+    width: 537px;
+}
+.video-conteudo{
+    display:flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.video-conteudo h2{
+    width: 875px;
+    height: 23px;
+    font: 20px "Roboto";
+    font-weight: 600;
+    color: black;
+}
+
+.video{
+    background: #CCC;
+}
+
+.comentario{
+    text-align: justify;
+    color:#515151;
+}
+
+b{
+    font: 12px "Roboto";
+    font-weight: normal;
+    margin: 0;
+}
+#acao{
+    width: 902px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    justify-content: space-between;
+}
+
+.visualizacao{
+    width: 391px;
+    height: 16px;
+    font:14px "Roboto";
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+p{
+    width: 510px;
+    height: 64px;
+    font:14px "Roboto";
+    font-weight: normal;
+}
+
+.btn{
+    width: 159px;
+    height: 40px;
+    background: #CC0000;
+    color: #FFFFFF;
+    font-weight: 600;
+    font:14px "Roboto";
+    border: none;
+}
+
+#acao img{
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+    
+}
+
+.conteudo{
+    flex: 1;
+}
+
+.conteudo img{
+
+    object-fit: none;
+}
+.descricao{
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+}
+.descricao-cursos{
+    width: 196px;
+    height: 89px;
+    flex:1 1 20%;
+    min-width: 220px;
+    padding: 5px;
+    border-radius: 5px;
+    
+}
+.descricao-cursos h3{
+    font:14px "Roboto";
+    font-weight: 600;
+    word-wrap: break-word;
+}
+
+.descricao-cursos span, p{
+    font: 12px "Roboto";
+    font-weight: 400px;
+}
+
+
